@@ -26,3 +26,8 @@ venv/
 
 # GPC local index state
 .gpc/
+
+# Implementation prototypes (policy: knowledge-base-only, do not implement)
+mcp_server.py
+README-MCP-SETUP.md
+SETUP-MCP-SERVER.md
